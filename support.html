@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GateReady — Support &amp; FAQ</title>
+  <meta name="description" content="Support, FAQ, and troubleshooting guide for GateReady for iOS." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; }
+    p, li { color: var(--muted); margin: 0 0 10px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 26px;
+      margin-bottom: 18px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    nav { margin-bottom: 24px; font-size: 0.9rem; }
+    nav a { margin-right: 16px; }
+    footer { margin-top: 28px; font-size: 0.85rem; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>GateReady Support</h1>
+    <p class="meta">Offline carry-on, multi-leg rule &amp; power-bank Wh checker for iOS 17+.</p>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+
+    <div class="card">
+      <h2>How does the strictest-leg check work?</h2>
+      <p>Select every airline on your itinerary (for example, <strong>UA → NH</strong> or <strong>DL → FR</strong>). GateReady intersects all legs and applies the strictest rule for carry-on dimensions, personal-item dimensions, per-piece vs. combined cabin weight, power-bank count, Wh limits, overhead-bin bans, in-flight use bans, and terminal protection requirements.</p>
+    </div>
+
+    <div class="card">
+      <h2>How is Watt-hours (Wh) calculated?</h2>
+      <p>GateReady always prefers the explicit <strong>Wh</strong> printed directly on your power bank's label. If only <strong>mAh</strong> is printed, GateReady calculates <strong>Wh = (mAh × V) ÷ 1,000</strong> using the nominal cell voltage (commonly 3.6–3.85 V, defaulting to 3.7 V). USB output voltages (5 V / 9 V / 12 V / 20 V) are intentionally ignored to prevent inflated readings.</p>
+    </div>
+
+    <div class="card">
+      <h2>Why is my airline showing a "2027 UPDATE" badge?</h2>
+      <p>Starting <strong>January 1, 2027</strong>, updated IATA-aligned rules tighten power-bank carriage on participating airlines (including Singapore Airlines, Scoot, ANA, JAL, and others), banning power banks above 100 Wh outright without prior approval. Toggle <em>Apply Jan 1, 2027 IATA Battery Rules</em> on the Trip Check screen to preview upcoming trips.</p>
+    </div>
+
+    <div class="card">
+      <h2>The OCR scanner didn't read my power bank label</h2>
+      <p>Fine-print battery labels are often low contrast. Move closer under bright indirect light so glare doesn't hide digits, try taking a sharp photo with the Camera app and selecting <strong>Choose Photo</strong>, or enter the printed mAh / V / Wh values directly in <strong>Manual Calc</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2>Report an Airline Rule Update or Bug</h2>
+      <p>Spot an airline policy change or need help? Open a ticket on the <a href="https://github.com/patp821/gateready-legal/issues">GateReady Support Issue Tracker</a> with the airline code, rule detail, and official airline URL.</p>
+    </div>
+
+    <footer>
+      &copy; 2026 GateReady &nbsp;•&nbsp; <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
