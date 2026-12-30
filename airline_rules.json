@@ -1,9 +1,9 @@
 {
-  "schemaVersion": "2026.12.29.2",
-  "lastVerified": "2026-12-29",
+  "schemaVersion": "2026.12.30",
+  "lastVerified": "2026-12-30",
   "iata2027EffectiveDate": "2027-01-01",
   "refreshUrl": "https://patp821.github.io/cabincheck-legal/airline_rules.json",
-  "disclaimer": "CabinCheck summarizes published airline baggage and lithium-battery rules for quick planning. Confirm final rules, fare inclusions, and security directives with your operating carrier before departure.",
+  "disclaimer": "Rules change by route, aircraft, and fare. Confirm final limits with your operating airline.",
   "airlines": [
     {
       "iataCode": "UA",
@@ -35,16 +35,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.united.com/en/us/fly/baggage/electronic-devices.html",
-      "notes": "22\u00d714\u00d79 in carry-on. Basic Economy excludes overhead bag on most domestic routes. Overhead bin power-bank ban effective Mar 1, 2026.",
+      "notes": "No overhead bin storage or seat recharging for power banks (since March 1, 2026).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "DL",
@@ -72,16 +73,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.delta.com/us/en/baggage/carry-on-baggage",
-      "notes": "22\u00d714\u00d79 in (45 linear in). No charging devices during taxi/takeoff/landing. Max 2 power banks; no overhead bin storage.",
+      "notes": "No overhead bin storage for power banks; keep under seat or on your person.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "AA",
@@ -113,16 +115,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-05-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.aa.com/i18n/travel-info/baggage/restricted-items.jsp",
-      "notes": "22\u00d714\u00d79 in carry-on. Two-bank limit effective May 1, 2026; no recharging from in-seat power.",
+      "notes": "Up to 2 power banks, under seat or on person; no seat recharging (since May 1, 2026).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "WN",
@@ -150,10 +153,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-20",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.southwest.com/html/customer-service/baggage/carryon-bags-pol.html",
-      "notes": "Strictest US power-bank cap: 1 power bank limit effective Apr 20, 2026. Must stay visible while in use (never in overhead bin or closed bag).",
-      "pendingUpdate": null
+      "notes": "Strictest US cap: 1 power bank per traveler, ≤100 Wh, visible while in use.",
+      "pendingUpdate": null,
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "B6",
@@ -185,16 +189,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.jetblue.com/traveling-together/baggage-information",
-      "notes": "22\u00d714\u00d79 in carry-on, 17\u00d713\u00d78 in personal item. Keep power banks under seat or on person.",
+      "notes": "22×14×9 in carry-on, 17×13×8 in personal item. Keep power banks under seat or on person.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "AS",
@@ -222,16 +227,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-baggage",
-      "notes": "22\u00d714\u00d79 in carry-on including wheels and handles. Power banks cabin-only, out of overhead bins.",
+      "notes": "22×14×9 in carry-on including wheels and handles. Power banks cabin-only, out of overhead bins.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "HA",
@@ -259,16 +265,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.hawaiianairlines.com/legal/domestic-contract-of-carriage/baggage-information",
-      "notes": "22\u00d714\u00d79 in, 25 lb (11.3 kg) cap. Keep power banks accessible under seat.",
+      "notes": "22×14×9 in, 25 lb (11.3 kg) cap. Keep power banks accessible under seat.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "F9",
@@ -300,16 +307,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flyfrontier.com/travel/travel-info/bag-options/",
-      "notes": "Paid carry-on (35 lb / 15.9 kg). Free personal item strictly sized at 18\u00d714\u00d78 in.",
+      "notes": "Paid carry-on (35 lb / 15.9 kg). Free personal item strictly sized at 18×14×8 in.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "NK",
@@ -341,16 +349,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.spirit.com/optional-services",
-      "notes": "Paid carry-on; free personal item strictly 18\u00d714\u00d78 in.",
+      "notes": "Paid carry-on; free personal item strictly 18×14×8 in.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "SY",
@@ -382,16 +391,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.suncountry.com/bags-optional-services",
-      "notes": "Free under-seat item (17\u00d713\u00d79 in); overhead carry-on is paid (35 lb max).",
+      "notes": "Free under-seat item (17×13×9 in); overhead carry-on is paid (35 lb max).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "MX",
@@ -423,16 +433,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flybreeze.com/support?a=Baggage-Allowance",
-      "notes": "Personal item free (17\u00d713\u00d78 in); carry-on paid on No Flex fares.",
+      "notes": "Personal item free (17×13×8 in); carry-on paid on No Flex fares.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AC",
@@ -464,16 +475,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html",
-      "notes": "55\u00d740\u00d723 cm carry-on; must lift unassisted. Basic fares on North America routes include personal item only.",
+      "notes": "55×40×23 cm carry-on; must lift unassisted. Basic fares on North America routes include personal item only.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "WS",
@@ -505,16 +517,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.westjet.com/en-ca/baggage/carry-on",
-      "notes": "Slightly shorter 53\u00d738\u00d723 cm carry-on sizer! UltraBasic excludes overhead carry-on.",
+      "notes": "Slightly shorter 53×38×23 cm carry-on sizer! UltraBasic excludes overhead carry-on.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "PD",
@@ -546,16 +559,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flyporter.com/en-ca/travel-information/baggage/carry-on-allowance",
-      "notes": "Basic fares allow personal item only; Standard+ adds 55\u00d740\u00d723 cm overhead bag.",
+      "notes": "Basic fares allow personal item only; Standard+ adds 55×40×23 cm overhead bag.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "F8",
@@ -587,7 +601,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://flyflair.com/travel-info/baggage",
       "notes": "Personal item free; paid carry-on capped at 10 kg.",
       "pendingUpdate": {
@@ -596,7 +610,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "TS",
@@ -628,16 +643,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.airtransat.com/en-CA/travel-information/baggage/weight-dimensions",
-      "notes": "51\u00d740\u00d723 cm carry-on (shorter height!). Eco Budget excludes overhead bag.",
+      "notes": "51×40×23 cm carry-on (shorter height!). Eco Budget excludes overhead bag.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "noWeightCap"
     },
     {
       "iataCode": "AM",
@@ -665,16 +681,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://aeromexico.com/en-us/travel-information/baggage/hand-baggage",
-      "notes": "55\u00d740\u00d725 cm, 10 kg combined in Basic Economy (15 kg in standard cabins).",
+      "notes": "55×40×25 cm, 10 kg combined in Basic Economy (15 kg in standard cabins).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "LH",
@@ -706,7 +723,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://business.lufthansagroup.com/ca/en/program/experts/news/power-banks-on-board--updated-regulations-from-january-2026",
       "notes": "Lufthansa Group Jan 15, 2026 rule: max 2 power banks, NO overhead bin, NO in-flight use/recharging. Strict 8 kg check at FRA/MUC.",
       "pendingUpdate": {
@@ -715,7 +732,20 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "LX",
@@ -747,7 +777,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://newsroom.swiss.com/en/swiss-introduces-new-rules-for-power-banks-on-board/",
       "notes": "Lufthansa Group Jan 15, 2026 rule: max 2 power banks, no overhead bin, no in-flight use/recharging.",
       "pendingUpdate": {
@@ -756,7 +786,20 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "OS",
@@ -788,7 +831,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://business.lufthansagroup.com/ca/en/program/experts/news/power-banks-on-board--updated-regulations-from-january-2026",
       "notes": "Lufthansa Group Jan 15, 2026 rule: max 2 power banks, no overhead bin, no in-flight use/recharging.",
       "pendingUpdate": {
@@ -797,7 +840,15 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "SN",
@@ -829,7 +880,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://business.lufthansagroup.com/ca/en/program/experts/news/power-banks-on-board--updated-regulations-from-january-2026",
       "notes": "Lufthansa Group Jan 15, 2026 rule: max 2 power banks, no overhead bin, no in-flight use/recharging.",
       "pendingUpdate": {
@@ -838,7 +889,15 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "EW",
@@ -870,16 +929,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.eurowings.com/en/information/baggage/hand-luggage.html",
-      "notes": "BASIC fare includes small bag only (40\u00d730\u00d725 cm). Lufthansa Group power-bank ban effective Jan 15, 2026.",
+      "notes": "BASIC fare includes small bag only (40×30×25 cm). Lufthansa Group power-bank ban effective Jan 15, 2026.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "FR",
@@ -911,10 +971,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://help.ryanair.com/hc/en-gb/categories/12489112419089-Bag-Rules",
-      "notes": "Non-Priority includes ONLY 40\u00d730\u00d720 cm under-seat bag. Priority adds 55\u00d740\u00d720 cm (10 kg). Power banks strictly \u2264100 Wh.",
-      "pendingUpdate": null
+      "notes": "Free fares include 40×30×20 cm under-seat bag only. Overhead bag requires Priority.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "W6",
@@ -946,10 +1007,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://wizzair.com/en-gb/information-and-services/travel-information/baggage",
-      "notes": "Standard fare includes ONLY 40\u00d730\u00d720 cm free bag (10 kg). WIZZ Priority adds trolley bag (55\u00d740\u00d723 cm).",
-      "pendingUpdate": null
+      "notes": "Free fares include 40×30×20 cm under-seat bag only. Overhead bag requires WIZZ Priority.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "U2",
@@ -981,10 +1043,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.easyjet.com/en/help/baggage/cabin-bags",
-      "notes": "Standard fare includes under-seat bag only (45\u00d736\u00d720 cm, 15 kg). In-flight power-bank use banned.",
-      "pendingUpdate": null
+      "notes": "Free fares include 45×36×20 cm under-seat bag only. Large cabin bag requires add-on.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "LS",
@@ -1016,10 +1079,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.jet2.com/en/faqs?topic=baggage-and-sports-equipment&category=hand-luggage",
-      "notes": "10 kg hand luggage included standard (56\u00d745\u00d725 cm) plus small under-seat bag.",
-      "pendingUpdate": null
+      "notes": "10 kg hand luggage included standard (56×45×25 cm) plus small under-seat bag.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "VY",
@@ -1051,16 +1115,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://help.vueling.com/hc/en-gb/articles/19798739303185-Hand-luggage",
-      "notes": "Basic fares include under-seat bag only (40\u00d730\u00d720 cm); overhead 10 kg bag is extra.",
+      "notes": "Basic fares include under-seat bag only (40×30×20 cm); overhead 10 kg bag is extra.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "HV",
@@ -1092,7 +1157,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.transavia.com/help/en-eu/luggage/hand-luggage",
       "notes": "Combined 10 kg allowance; Basic fare includes small under-seat bag only.",
       "pendingUpdate": {
@@ -1101,7 +1166,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "DY",
@@ -1116,9 +1182,9 @@
       },
       "carryOnMaxLinearCm": null,
       "personalItemCm": {
-        "height": 30,
-        "width": 20,
-        "depth": 38
+        "height": 38,
+        "width": 30,
+        "depth": 20
       },
       "carryOnMaxKg": null,
       "combinedCabinMaxKg": 10.0,
@@ -1133,16 +1199,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.norwegian.com/en/travel-info/baggage/hand-baggage/",
-      "notes": "LowFare includes under-seat bag only (30\u00d720\u00d738 cm). Combined 10 kg cap with overhead add-on.",
+      "notes": "LowFare includes under-seat bag only (30×20×38 cm). Combined 10 kg cap with overhead add-on.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "BA",
@@ -1161,7 +1228,7 @@
         "width": 30,
         "depth": 15
       },
-      "carryOnMaxKg": null,
+      "carryOnMaxKg": 23.0,
       "combinedCabinMaxKg": null,
       "includedInBasicFare": true,
       "powerBankMaxWhNoApproval": 100,
@@ -1174,16 +1241,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.britishairways.com/content/information/baggage-essentials",
-      "notes": "Generous 56\u00d745\u00d725 cm box; must lift unassisted. Keep power banks on person or under seat.",
+      "notes": "Up to 23 kg per bag (must lift unassisted). Personal item fits under seat.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "IB",
@@ -1215,16 +1283,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.iberia.com/us/luggage/hand-luggage/",
-      "notes": "56\u00d740\u00d725 cm carry-on (10 kg Economy).",
+      "notes": "56×40×25 cm carry-on (10 kg Economy).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "EI",
@@ -1256,10 +1325,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.aerlingus.com/prepare/bags/carry-on-baggage/",
       "notes": "10 kg carry-on (Saver fares require carry-on option). In-flight power-bank use banned.",
-      "pendingUpdate": null
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AF",
@@ -1291,7 +1361,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://wwws.airfrance.us/information/bagages/bagage-cabine-soute",
       "notes": "12 kg combined Economy limit (carry-on + accessory).",
       "pendingUpdate": {
@@ -1300,7 +1370,25 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "premiumEconomy": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 12.0,
+          "note": "2 carry-on bags + 1 personal, 12 kg combined"
+        },
+        "business": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 18.0,
+          "note": "2 carry-on bags + 1 personal, 18 kg combined"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 18.0,
+          "note": "2 carry-on bags + 1 personal, 18 kg combined"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "KL",
@@ -1332,7 +1420,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.klm.com/information/baggage/hand-baggage-allowance",
       "notes": "12 kg combined limit. Basic fares include under-seat bag only.",
       "pendingUpdate": {
@@ -1341,7 +1429,20 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "premiumEconomy": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 12.0,
+          "note": "2 carry-on bags + 1 personal, 12 kg combined"
+        },
+        "business": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 18.0,
+          "note": "2 carry-on bags + 1 personal, 18 kg combined"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "SK",
@@ -1373,7 +1474,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flysas.com/us-en/travel-info/baggage/carry-on/",
       "notes": "SAS Go Light includes under-seat bag only; Go Smart/Plus adds 8 kg overhead carry-on.",
       "pendingUpdate": {
@@ -1382,7 +1483,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AY",
@@ -1414,16 +1516,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.finnair.com/en/baggage-on-finnair/carry-on-baggage",
-      "notes": "Superlight fares include ONLY under-seat bag (40\u00d730\u00d715 cm). Classic/Flex adds 8 kg combined carry-on.",
+      "notes": "Superlight fares include ONLY under-seat bag (40×30×15 cm). Classic/Flex adds 8 kg combined carry-on.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "TP",
@@ -1455,16 +1558,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flytap.com/en-us/baggage/hand-baggage",
-      "notes": "10 kg carry-on (55\u00d740\u00d725 cm) plus 2 kg personal item.",
+      "notes": "10 kg carry-on (55×40×25 cm) plus 2 kg personal item.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AZ",
@@ -1496,16 +1600,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.ita-airways.com/en_us/fly-ita/baggage/hand-baggage.html",
-      "notes": "8 kg Economy carry-on (55\u00d735\u00d725 cm).",
+      "notes": "8 kg Economy carry-on (55×35×25 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "LO",
@@ -1537,16 +1642,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.lot.com/us/en/journey/baggage/carry-on-baggage",
-      "notes": "8 kg Economy carry-on (55\u00d740\u00d723 cm) + thin personal item.",
+      "notes": "8 kg Economy carry-on (55×40×23 cm) + thin personal item.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "A3",
@@ -1578,7 +1684,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://en.aegeanair.com/travel-info/travelling-with-aegean/baggage/baggage-allowance/",
       "notes": "Light fare allows 1 item only (either 8 kg carry-on or personal bag).",
       "pendingUpdate": {
@@ -1587,7 +1693,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "DE",
@@ -1619,16 +1726,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.condor.com/us/flight-preparation/baggage-and-animals/carry-on.jsp",
-      "notes": "Economy Light includes tiny 40\u00d730\u00d710 cm bag only; combined 8 kg with carry-on.",
+      "notes": "Economy Light includes tiny 40×30×10 cm bag only; combined 8 kg with carry-on.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "FI",
@@ -1660,16 +1768,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.icelandair.com/support/baggage/allowance/",
-      "notes": "55\u00d740\u00d720 cm (10 kg). Economy Light includes small under-seat bag only.",
+      "notes": "55×40×20 cm (10 kg). Economy Light includes small under-seat bag only.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "TK",
@@ -1701,7 +1810,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.turkishairlines.com/en-int/any-questions/carry-on-baggage/",
       "notes": "8 kg Economy carry-on. In-flight power-bank use/charging prohibited.",
       "pendingUpdate": {
@@ -1710,7 +1819,15 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 8.0,
+          "note": "2 carry-on bags up to 8 kg each (16 kg total)"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "VS",
@@ -1738,16 +1855,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://help.virginatlantic.com/gb/en/baggage/hand-baggage.html",
-      "notes": "10 kg Economy carry-on (56\u00d736\u00d723 cm). Keep power banks accessible under seat.",
+      "notes": "10 kg Economy carry-on (56×36×23 cm). Keep power banks accessible under seat.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "NH",
@@ -1761,7 +1879,11 @@
         "depth": 25
       },
       "carryOnMaxLinearCm": 115,
-      "personalItemCm": null,
+      "personalItemCm": {
+        "height": 40,
+        "width": 30,
+        "depth": 20
+      },
       "carryOnMaxKg": null,
       "combinedCabinMaxKg": 10.0,
       "includedInBasicFare": true,
@@ -1775,16 +1897,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.ana.co.jp/en/jp/guide/boarding-procedures/baggage/international/caution/",
-      "notes": "10 kg combined total. Lowers >100 Wh limit to strict outright ban Jan 1, 2027.",
+      "notes": "10 kg combined across carry-on + personal item (40×30×20 cm effective July 1, 2026).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "JL",
@@ -1812,7 +1935,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.jal.co.jp/jp/en/inter/baggage/limit/",
       "notes": "10 kg combined total. Lowers >100 Wh limit to strict outright ban Jan 1, 2027.",
       "pendingUpdate": {
@@ -1821,7 +1944,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "ZG",
@@ -1853,7 +1977,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.zipair.net/en/service/baggage",
       "notes": "Strict 7 kg COMBINED allowance (2 pieces total). Paid upgrade to 15 kg available before airport.",
       "pendingUpdate": {
@@ -1862,7 +1986,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "MM",
@@ -1890,7 +2015,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flypeach.com/en/lm/ai/airports/baggage/carry_on_bag",
       "notes": "Strict 7 kg combined weight; shorter 50 cm height limit!",
       "pendingUpdate": {
@@ -1899,7 +2024,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "SQ",
@@ -1927,16 +2053,29 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.singaporeair.com/en_UK/sg/faq/onboard-experience/safety-regulations/",
-      "notes": "7 kg Economy carry-on; 40\u00d730\u00d710 cm personal item. No in-flight use/recharge since Apr 2025. Bans >100 Wh outright starting Jan 1, 2027.",
+      "notes": "7 kg Economy carry-on; 40×30×10 cm personal item. No in-flight use/recharge since Apr 2025. Bans >100 Wh outright starting Jan 1, 2027.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "note": "2 carry-on bags up to 7 kg each"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "note": "2 carry-on bags up to 7 kg each (Suites/First)"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "TR",
@@ -1968,7 +2107,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flyscoot.com/en/plan/booking-your-flight/baggage",
       "notes": "10 kg combined cabin allowance. SIA Group rules: max 2 power banks, no in-flight use, >100 Wh banned Jan 1, 2027.",
       "pendingUpdate": {
@@ -1977,7 +2116,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "KE",
@@ -2009,7 +2149,7 @@
       "terminalProtectionRequired": true,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-20",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.koreanair.com/contents/plan-your-travel/baggage/restricted-item?hl=en",
       "notes": "South Korea rule: no overhead bin, taped ports or individual zip bag required, no in-flight use/charging since Jan 26, 2026, max 2 banks.",
       "pendingUpdate": {
@@ -2018,7 +2158,20 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 18.0,
+          "note": "Prestige: 2 carry-on bags, 18 kg combined"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 18.0,
+          "note": "First: 2 carry-on bags, 18 kg combined"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "OZ",
@@ -2050,7 +2203,7 @@
       "terminalProtectionRequired": true,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-20",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://flyasiana.com/C/US/EN/contents/carry-on-baggage",
       "notes": "South Korea / Hanjin Group rules: taped ports or individual zip bag, no overhead bin, no in-flight use/charging, max 2 banks.",
       "pendingUpdate": {
@@ -2059,7 +2212,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "7C",
@@ -2091,7 +2245,7 @@
       "terminalProtectionRequired": true,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-20",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.jejuair.net/en/linkService/boardingProcessGuide/carryOnBaggage.do",
       "notes": "South Korea rule: max 2 power banks, zip bag/taped ports, no overhead bin, no in-flight use/charging.",
       "pendingUpdate": {
@@ -2100,7 +2254,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "TW",
@@ -2132,7 +2287,7 @@
       "terminalProtectionRequired": true,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-04-20",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.twayair.com/app/serviceInfo/contents/1148",
       "notes": "South Korea rule: max 2 power banks, zip bag/taped ports, no overhead bin, no in-flight use/charging.",
       "pendingUpdate": {
@@ -2141,7 +2296,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "CX",
@@ -2173,10 +2329,23 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": true,
       "effectiveDate": "2026-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.cathaypacific.com/cx/en_US/baggage/controlled-and-banned-items.html",
       "notes": "7 kg Economy carry-on. Prohibits >100 Wh, overhead bin storage, and in-flight use/recharging.",
-      "pendingUpdate": null
+      "pendingUpdate": null,
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 1,
+          "carryOnMaxKg": 10.0,
+          "note": "1 carry-on bag up to 10 kg"
+        },
+        "first": {
+          "carryOnMaxPieces": 1,
+          "carryOnMaxKg": 15.0,
+          "note": "1 carry-on bag up to 15 kg"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "UO",
@@ -2208,10 +2377,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": true,
       "effectiveDate": "2026-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.hkexpress.com/en-hk/plan/travel-information/baggage-information/carry-on-baggage/",
-      "notes": "Ultra-Lite includes small personal item only (40\u00d725\u00d720 cm, 7 kg). Prohibits >100 Wh and in-flight power-bank use.",
-      "pendingUpdate": null
+      "notes": "Ultra-Lite includes small personal item only (40×25×20 cm, 7 kg). Prohibits >100 Wh and in-flight power-bank use.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "BR",
@@ -2243,10 +2413,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-03-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.evaair.com/en-global/fly-prepare/baggage/free-baggage/carry-on-baggage/",
       "notes": "7 kg Economy carry-on. Bans in-flight power-bank use/charging and >100 Wh packs.",
-      "pendingUpdate": null
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "CI",
@@ -2278,10 +2449,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-03-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.china-airlines.com/us/en/fly/prepare-for-the-fly/baggage/carry-on-baggage",
       "notes": "7 kg Economy carry-on. Bans in-flight power-bank use/charging and >100 Wh packs.",
-      "pendingUpdate": null
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "JX",
@@ -2313,10 +2485,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-03-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.starlux-airlines.com/en-US/check-fly-with-us/baggage-information/carry-on-baggage",
-      "notes": "7 kg Economy carry-on; slim 40\u00d730\u00d710 cm personal item. In-flight power-bank use prohibited.",
-      "pendingUpdate": null
+      "notes": "7 kg Economy carry-on; slim 40×30×10 cm personal item. In-flight power-bank use prohibited.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "CA",
@@ -2344,10 +2517,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": true,
       "effectiveDate": "2025-06-28",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.airchina.us/US/GB/info/carry-on-baggage/",
-      "notes": "5 kg Economy carry-on! China domestic legs strictly require visible CCC/3C mark and clear Wh label.",
-      "pendingUpdate": null
+      "notes": "China domestic flights strictly require a printed CCC (3C) mark on power banks.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "MU",
@@ -2375,10 +2549,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": true,
       "effectiveDate": "2025-06-28",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://us.ceair.com/en/baggage.html",
-      "notes": "8 kg Economy carry-on. China domestic legs strictly require visible CCC/3C mark and Wh rating.",
-      "pendingUpdate": null
+      "notes": "China domestic flights strictly require a printed CCC (3C) mark on power banks.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "CZ",
@@ -2406,10 +2581,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": true,
       "effectiveDate": "2025-06-28",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.csair.com/en/tourguide/luggage_service/carryon_luggage/",
-      "notes": "8 kg Economy carry-on. China domestic legs strictly require visible CCC/3C mark and Wh rating.",
-      "pendingUpdate": null
+      "notes": "China domestic flights strictly require a printed CCC (3C) mark on power banks.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "TG",
@@ -2441,10 +2617,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-03-15",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.thaiairways.com/en/plan/travel_information/baggage.page",
-      "notes": "7 kg Economy carry-on. In-flight power-bank use banned; strictly \u2264100 Wh.",
-      "pendingUpdate": null
+      "notes": "7 kg Economy carry-on. In-flight power-bank use banned; strictly ≤100 Wh.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AK",
@@ -2476,10 +2653,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-AirAsia",
-      "notes": "Strict 7 kg COMBINED weight at gate. Power banks strictly \u2264100 Wh, no overhead bin, no in-flight use.",
-      "pendingUpdate": null
+      "notes": "Strict 7 kg COMBINED weight at gate. Power banks strictly ≤100 Wh, no overhead bin, no in-flight use.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "MH",
@@ -2511,7 +2689,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html",
       "notes": "7 kg combined cabin allowance in Economy. Keep power banks accessible; no in-flight use.",
       "pendingUpdate": {
@@ -2520,7 +2698,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "VN",
@@ -2552,7 +2731,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.vietnamairlines.com/us/en/travel-information/baggage/baggage-allowance-hand-baggage",
       "notes": "12 kg combined Economy (10 kg bag + small item). No in-flight power-bank charging.",
       "pendingUpdate": {
@@ -2561,7 +2740,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "VJ",
@@ -2589,10 +2769,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.vietjetair.com/en/pages/baggage-1607500703609",
-      "notes": "Strict 7 kg combined cabin weight; strictly \u2264100 Wh power banks.",
-      "pendingUpdate": null
+      "notes": "Strict 7 kg combined cabin weight; strictly ≤100 Wh power banks.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "PR",
@@ -2620,7 +2801,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.philippineairlines.com/en/before-you-fly/baggage-information/baggage-allowance/carry-on-baggage",
       "notes": "7 kg carry-on limit in Economy. Keep power banks under seat or on person.",
       "pendingUpdate": {
@@ -2629,7 +2810,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "5J",
@@ -2657,10 +2839,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://help.cebupacificair.com/article/hand-carry-baggage-allowance-119707",
-      "notes": "Strict 7 kg combined carry-on allowance; power banks \u2264100 Wh.",
-      "pendingUpdate": null
+      "notes": "Strict 7 kg combined carry-on allowance; power banks ≤100 Wh.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "GA",
@@ -2688,7 +2871,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-04-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.garuda-indonesia.com/other-countries/en/garuda-indonesia-experience/on-ground/baggage",
       "notes": "7 kg Economy carry-on; max 2 power banks kept accessible.",
       "pendingUpdate": {
@@ -2697,7 +2880,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "6E",
@@ -2725,7 +2909,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.goindigo.in/baggage/baggage-allowance.html",
       "notes": "7 kg Economy cabin bag + 3 kg small personal item. Power banks cabin-only, keep accessible.",
       "pendingUpdate": {
@@ -2734,7 +2918,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AI",
@@ -2762,16 +2947,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
-      "notes": "7 kg Economy carry-on (55\u00d740\u00d720 cm).",
+      "notes": "7 kg Economy carry-on (55×40×20 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "QF",
@@ -2799,16 +2985,34 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.qantas.com/us/en/travel-info/baggage/carry-on-baggage.html",
-      "notes": "7 kg single-piece international Economy carry-on (56\u00d736\u00d723 cm, 115 cm linear).",
+      "notes": "7 kg single-piece international Economy carry-on (56×36×23 cm, 115 cm linear).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "premiumEconomy": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "note": "2 carry-on bags up to 7 kg each (14 kg total)"
+        },
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "note": "2 carry-on bags up to 7 kg each (14 kg total)"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "note": "2 carry-on bags up to 7 kg each (14 kg total)"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "VA",
@@ -2836,16 +3040,24 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.virginaustralia.com/au/en/travel-info/baggage/carry-on-baggage/",
-      "notes": "7 kg Economy carry-on (56\u00d736\u00d723 cm).",
+      "notes": "7 kg Economy carry-on (56×36×23 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 14.0,
+          "note": "2 carry-on bags, 14 kg combined"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "JQ",
@@ -2873,10 +3085,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-01-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.jetstar.com/au/en/help/articles/carry-on-baggage-what-can-i-bring",
-      "notes": "Strict 7 kg COMBINED gate-weighed allowance! Power banks strictly \u2264100 Wh.",
-      "pendingUpdate": null
+      "notes": "Strict 7 kg COMBINED gate-weighed allowance! Power banks strictly ≤100 Wh.",
+      "pendingUpdate": null,
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "NZ",
@@ -2900,7 +3113,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.airnewzealand.com/carry-on-baggage",
       "notes": "118 cm combined linear max, 7 kg Economy carry-on.",
       "pendingUpdate": {
@@ -2909,7 +3122,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "EK",
@@ -2937,10 +3151,30 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": true,
       "effectiveDate": "2025-10-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.emirates.com/english/before-you-fly/baggage/cabin-baggage-rules/",
       "notes": "1 piece total (7 kg) in Economy. Bans >100 Wh power banks, overhead bin storage, and in-flight use/recharging.",
-      "pendingUpdate": null
+      "pendingUpdate": null,
+      "cabinClasses": {
+        "premiumEconomy": {
+          "carryOnMaxPieces": 1,
+          "carryOnMaxKg": 10.0,
+          "note": "1 carry-on bag up to 10 kg"
+        },
+        "business": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "combinedCabinMaxKg": 14.0,
+          "note": "2 items (briefcase + handbag/garment), 7 kg each"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "carryOnMaxKg": 7.0,
+          "combinedCabinMaxKg": 14.0,
+          "note": "2 items (briefcase + handbag/garment), 7 kg each"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "QR",
@@ -2968,16 +3202,29 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.qatarairways.com/en/baggage/allowance.html",
-      "notes": "50 cm carry-on height catches standard 55\u201356 cm spinners! 7 kg Economy cap.",
+      "notes": "50 cm carry-on height catches standard 55–56 cm spinners! 7 kg Economy cap.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "cabinClasses": {
+        "business": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 15.0,
+          "note": "2 carry-on bags, 15 kg combined"
+        },
+        "first": {
+          "carryOnMaxPieces": 2,
+          "combinedCabinMaxKg": 15.0,
+          "note": "2 carry-on bags, 15 kg combined"
+        }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "EY",
@@ -3005,16 +3252,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.etihad.com/en-us/fly-etihad/baggage/cabin-bags",
-      "notes": "7 kg Economy carry-on (56\u00d736\u00d723 cm). Keep power banks accessible under seat.",
+      "notes": "7 kg Economy carry-on (56×36×23 cm). Keep power banks accessible under seat.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "SV",
@@ -3042,16 +3290,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.saudia.com/before-flying/baggage/hand-baggage",
-      "notes": "7 kg Guest Class carry-on (56\u00d745\u00d725 cm).",
+      "notes": "7 kg Guest Class carry-on (56×45×25 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "FZ",
@@ -3079,10 +3328,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2025-10-01",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flydubai.com/en/flying-with-us/baggage/hand-baggage",
-      "notes": "7 kg Economy (55\u00d738\u00d720 cm); follows Emirates Group strict \u2264100 Wh & no in-flight power-bank use.",
-      "pendingUpdate": null
+      "notes": "7 kg Economy (55×38×20 cm); follows Emirates Group strict ≤100 Wh & no in-flight power-bank use.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "LA",
@@ -3114,16 +3364,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.latamairlines.com/us/en/experience/prepare-your-trip/baggage/carry-on",
-      "notes": "55\u00d735\u00d725 cm (10 kg Economy, 12 kg Brazil domestic). Basic fare allows personal item only.",
+      "notes": "55×35×25 cm (10 kg Economy, 12 kg Brazil domestic). Basic fare allows personal item only.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AV",
@@ -3155,16 +3406,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.avianca.com/en/before-your-trip/prepare-your-baggage/carry-on-baggage/",
-      "notes": "XS/Basic fare includes personal item ONLY (45\u00d735\u00d720 cm).",
+      "notes": "XS/Basic fare includes personal item ONLY (45×35×20 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "CM",
@@ -3196,16 +3448,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.copaair.com/en-us/travel-information/baggage-information/carry-on-baggage/",
-      "notes": "56\u00d736\u00d726 cm (10 kg).",
+      "notes": "56×36×26 cm (10 kg).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "G3",
@@ -3233,16 +3486,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.voegol.com.br/en/information/baggage",
-      "notes": "55\u00d735\u00d725 cm (10 kg ANAC Brazil standard).",
+      "notes": "55×35×25 cm (10 kg ANAC Brazil standard).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AD",
@@ -3270,16 +3524,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.voeazul.com.br/us/en/your-trip/plan/baggage",
-      "notes": "55\u00d735\u00d725 cm (10 kg ANAC Brazil standard).",
+      "notes": "55×35×25 cm (10 kg ANAC Brazil standard).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "Y4",
@@ -3311,16 +3566,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://cms.volaris.com/en/travel-info/baggage-policy/",
-      "notes": "Zero fare includes personal item ONLY (45\u00d735\u00d720 cm); combined 10 kg on Basic+.",
+      "notes": "Zero fare includes personal item ONLY (45×35×20 cm); combined 10 kg on Basic+.",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "VB",
@@ -3352,7 +3608,7 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.vivaaerobus.com/en-us/info/baggage",
       "notes": "Zero fare includes personal item ONLY; Light adds 10 kg carry-on.",
       "pendingUpdate": {
@@ -3361,7 +3617,8 @@
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "fareDependent"
     },
     {
       "iataCode": "ET",
@@ -3389,16 +3646,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.ethiopianairlines.com/us/information/baggage-information/free-baggage-allowance",
-      "notes": "7 kg Economy carry-on (55\u00d740\u00d723 cm).",
+      "notes": "7 kg Economy carry-on (55×40×23 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "AT",
@@ -3426,16 +3684,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.royalairmaroc.com/us-en/baggage-information",
-      "notes": "10 kg Economy carry-on (55\u00d740\u00d725 cm).",
+      "notes": "10 kg Economy carry-on (55×40×25 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "MS",
@@ -3463,16 +3722,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.egyptair.com/en/fly/baggage/Pages/baggage-allowance.aspx",
-      "notes": "8 kg Economy carry-on (55\u00d740\u00d723 cm).",
+      "notes": "8 kg Economy carry-on (55×40×23 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "SA",
@@ -3500,16 +3760,17 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.flysaa.com/manage-fly/baggage/carry-on-baggage",
-      "notes": "8 kg Economy carry-on (56\u00d736\u00d723 cm).",
+      "notes": "8 kg Economy carry-on (56×36×23 cm).",
       "pendingUpdate": {
         "effectiveDate": "2027-01-01",
         "summary": "Jan 1, 2027 IATA-aligned rule: max 2 power banks, power banks >100 Wh prohibited outright.",
         "banOver100Wh": true,
         "powerBankMaxCount": 2,
         "allowRechargeFromSeat": false
-      }
+      },
+      "confidenceLevel": "published"
     },
     {
       "iataCode": "ZZ",
@@ -3541,10 +3802,11 @@
       "terminalProtectionRequired": false,
       "requiresClearLabelingOr3C": false,
       "effectiveDate": "2026-03-27",
-      "lastVerified": "2026-12-29",
+      "lastVerified": "2026-12-30",
       "officialUrl": "https://www.iata.org/en/youandiata/travelers/batteries/",
-      "notes": "Conservative fallback when your airline isn't listed yet: 55\u00d740\u00d720 cm, 7 kg combined, max 2 power banks \u2264100 Wh, no overhead bin, no in-flight use/recharging.",
-      "pendingUpdate": null
+      "notes": "Conservative fallback when your airline isn't listed yet: 55×40×20 cm, 7 kg combined, max 2 power banks ≤100 Wh, no overhead bin, no in-flight use/recharging.",
+      "pendingUpdate": null,
+      "confidenceLevel": "published"
     }
   ]
 }
